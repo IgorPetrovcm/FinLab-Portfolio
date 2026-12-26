@@ -1,0 +1,11 @@
+.private/
+.git/
+.env
+.env.*
+**/*.pdf
+**/*.db*
+**/*.sqlite*
+**/*.gguf
+**/*.log
+.venv/
+**/__pycache__/
