@@ -12,6 +12,8 @@
 *.sqlite3
 *.sqlite3-*
 *.gguf
+*.onnx
+.streamlit/secrets.toml
 *.log
 
 # Python
